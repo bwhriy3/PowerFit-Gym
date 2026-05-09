@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PowerFit Gym - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <i class="fas fa-dumbbell"></i>
+                    <h1>PowerFit Gym</h1>
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="membership.html">Membership</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Transform Your Body</h2>
+                <p>Professional trainers and modern equipment to achieve your fitness goals</p>
+                <div class="hero-buttons">
+                    <a href="membership.html" class="btn btn-primary">Join Now</a>
+                    <a href="#" class="btn btn-secondary" id="openModal">Calculate BMI</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2>Why Choose PowerFit?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-trophy"></i>
+                    <h3>Professional Trainers</h3>
+                    <p>Certified and experienced trainers</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>24/7 Open</h3>
+                    <p>Train whenever you want</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3>Modern Equipment</h3>
+                    <p>Latest technology fitness equipment</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Group Classes</h3>
+                    <p>Yoga, Pilates, Zumba and more</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="slider-section">
+        <div class="container">
+            <h2>Our Facilities</h2>
+            <div class="slider">
+                <div class="slide active">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&h=400&fit=crop" alt="Gym">
+                    <p>Weight Training Area</p>
+                </div>
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800&h=400&fit=crop" alt="Cardio">
+                    <p>Cardio Zone</p>
+                </div>
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?w=800&h=400&fit=crop" alt="Yoga">
+                    <p>Yoga Studio</p>
+                </div>
+                <button class="slider-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>PowerFit Gym</h3>
+                    <p>Your fitness destination</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="membership.html">Membership</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Istanbul, Turkey</p>
+                    <p>info@powerfitgym.com</p>
+                </div>
+            </div>
+            <p class="footer-bottom">&copy; 2024 PowerFit Gym. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="bmiModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>BMI Calculator</h2>
+            <form id="bmiForm">
+                <label>Weight (kg):</label>
+                <input type="number" id="weight" required>
+                <label>Height (cm):</label>
+                <input type="number" id="height" required>
+                <button type="submit" class="btn btn-primary">Calculate</button>
+            </form>
+            <div id="bmiResult"></div>
+        </div>
+    </div>
+
+    <button id="themeToggle" class="theme-toggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

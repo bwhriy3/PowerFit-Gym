@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PowerFit Gym - Membership</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <i class="fas fa-dumbbell"></i>
+                    <h1>PowerFit Gym</h1>
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="membership.html" class="active">Membership</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Membership Plans</h1>
+            <p>Choose your perfect plan</p>
+        </div>
+    </section>
+
+    <section class="pricing-section">
+        <div class="container">
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Basic</h3>
+                    <p class="price">$29<span>/month</span></p>
+                    <ul>
+                        <li>Gym access 24/7</li>
+                        <li>Cardio equipment</li>
+                        <li>Free weights</li>
+                    </ul>
+                    <a href="#register" class="btn btn-primary">Join Now</a>
+                </div>
+                <div class="pricing-card featured">
+                    <h3>Premium</h3>
+                    <p class="price">$59<span>/month</span></p>
+                    <ul>
+                        <li>Everything in Basic</li>
+                        <li>Group classes</li>
+                        <li>Swimming pool</li>
+                        <li>2 PT sessions</li>
+                    </ul>
+                    <a href="#register" class="btn btn-primary">Join Now</a>
+                </div>
+                <div class="pricing-card">
+                    <h3>Elite</h3>
+                    <p class="price">$99<span>/month</span></p>
+                    <ul>
+                        <li>Everything in Premium</li>
+                        <li>Unlimited PT sessions</li>
+                        <li>Nutrition consultation</li>
+                        <li>Guest passes</li>
+                    </ul>
+                    <a href="#register" class="btn btn-primary">Join Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="register-section" id="register">
+        <div class="container">
+            <h2>Register Now</h2>
+            <form id="membershipForm" class="membership-form">
+                <input type="text" id="firstName" placeholder="First Name" required>
+                <input type="text" id="lastName" placeholder="Last Name" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="tel" id="phone" placeholder="Phone" required>
+                <select id="plan" required>
+                    <option value="">Select Plan</option>
+                    <option value="basic">Basic - $29/month</option>
+                    <option value="premium">Premium - $59/month</option>
+                    <option value="elite">Elite - $99/month</option>
+                </select>
+                <label>
+                    <input type="checkbox" id="terms" required>
+                    I agree to terms and conditions
+                </label>
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>PowerFit Gym</h3>
+                    <p>Your fitness destination</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="membership.html">Membership</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Istanbul, Turkey</p>
+                    <p>info@powerfitgym.com</p>
+                </div>
+            </div>
+            <p class="footer-bottom">&copy; 2024 PowerFit Gym. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button id="themeToggle" class="theme-toggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
